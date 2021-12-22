@@ -94,7 +94,7 @@ The user can then select the Year and Month of data they wish to plot (including
 
 ![Adelaide 2021-12 Data](https://rfhead.net/sondes/docs/historical_map.jpg)
 
-The last observed position of each radiosonde is plotted on the map as a coloured circle, with the 'cooler' colours representing last positions close to the ground, and 'warmer' colours representing last positions higher in the air (indicating the landing location is fairly uncertain). The circle being filled with dark grey indicates that the radiosonde has recovery information associated with it.
+The last observed position of each radiosonde is plotted on the map as a coloured circle, with the 'cooler' colours representing last positions close to the ground, and 'warmer' colours representing last positions higher in the air (indicating the landing location is fairly uncertain). The circle being filled with dark grey indicates that the radiosonde has recovery information associated with it. (Note that recovery information only started being collected in the SondeHub DB in early 2021)
 
 Clicking the marker brings up further details:
 ![Historical Sonde Details](https://rfhead.net/sondes/docs/historical_details.jpg)

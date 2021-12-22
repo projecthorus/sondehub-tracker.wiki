@@ -90,7 +90,7 @@ From the same Launch Site information popup, clicking 'Historical' will query So
 
 ![Historical Data Selection](https://rfhead.net/sondes/docs/historical.jpg)
 
-The user can then select the Year and Month of data they wish to plot (including an 'All' option, which can result in a lot of data being plotted), and then click 'Fetch' to plot the information on the map:
+The user can then select the Year and Month of data they wish to plot (including an 'All' option, which can result in a lot of data being plotted), and then click 'Fetch' to plot the information on the map (be patient - this may take some time!):
 
 ![Adelaide 2021-12 Data](https://rfhead.net/sondes/docs/historical_map.jpg)
 

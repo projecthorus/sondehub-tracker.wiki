@@ -15,10 +15,10 @@ We will endeavour to keep this page up-to-date, however some sections may become
 * **Single-Sonde View:** `https://sondehub.org/<serial_number_here>`  (Useful when linking to a particular radiosonde path!)
 * **Historical View:** `https://sondehub.org/historical` (Not yet available)
 
-## SondeHub Map Overview
+## SondeHub Tracker Overview
 The following diagram shows the basic functions of the SondeHub Tracker in its default operating mode, when accessed via `https://sondehub.org`. 
 
-![SondeHub Map Overview](https://rfhead.net/sondes/docs/sondehub_overview.jpg)
+![SondeHub Tracker Overview](https://rfhead.net/sondes/docs/sondehub_overview.jpg)
 
 On first page load, all of the radiosondes on the left of the screen will be 'collapsed', only showing the radiosonde type and serial number. Clicking on an entry will expand it, showing detailed telemetry data. The map will automatically be panned and zoomed to show the selected radiosonde. Clicking a radiosonde on the map will also select and expand the corresponding list entry.
 
@@ -34,28 +34,31 @@ The following table provides some description of the different icons visible on 
 | Icon  | Description | | Icon | Description |
 | ------------- | ------------- |--|--|--|
 | ![Receiver](https://rfhead.net/sondes/docs/green_receiver.jpg)  | Receiver Station  | | ![Radiosonde Landed](https://rfhead.net/sondes/docs/payload_icon.png) | Radiosonde (Landed) |
-| ![Receiver - Patreon](https://rfhead.net/sondes/docs/bronze_receiver.jpg) ![Receiver - Patreon](https://rfhead.net/sondes/docs/silver_receiver.jpg) | Receiver Station ([Patreon](https://patreon.com/sondehub) Supporter) | | ![Radiosonde Recovered](https://rfhead.net/sondes/docs/payload-recovered.png) | Radiosonde (Recently Recovered) |
-| ![Launch Site Icon](https://rfhead.net/sondes/docs/launch_site_icon.jpg) | Launch Site | | ![Radiosonde Not Recovered](https://rfhead.net/sondes/docs/payload-not-recovered.png) | Radiosonde (Recovery Failed)) |
+| ![Receiver - Patreon](https://rfhead.net/sondes/docs/bronze_receiver.jpg) ![Receiver - Patreon](https://rfhead.net/sondes/docs/silver_receiver.jpg) | Receiver Station ([Patreon](https://patreon.com/sondehub) Supporter!) | | ![Radiosonde Recovered](https://rfhead.net/sondes/docs/payload-recovered.png) | Radiosonde (Landed - Recently Recovered) |
+| ![Launch Site Icon](https://rfhead.net/sondes/docs/launch_site_icon.jpg) | Launch Site | | ![Radiosonde Not Recovered](https://rfhead.net/sondes/docs/payload-not-recovered.png) | Radiosonde (Landed - Unsuccessful Recovery) |
 | ![Balloon Ascending](https://rfhead.net/sondes/docs/balloon_icon.png) | Radiosonde (Ascending) | | ![Chase Car](https://rfhead.net/sondes/docs/car-blue.png) | Chase Car |
 | ![Balloon Descending](https://rfhead.net/sondes/docs/parachute_icon.png) | Radiosonde (Descending) | | 
 
-Note that multiple colours are used to distinguish different radiosondes, landed payloads, and chase-cars. 
+Note that multiple colours are used to distinguish different radiosondes, landed payloads, and chase-cars. In many cases, these icons can be clicked on to bring up more information about each object. 
 
 
 ### Settings Tab
-The Settings Tab contains various adjustments to what and how data is shown on the map. These options are mostly self-explanatory, and may assist with de-cluttering the map in cases where lots of data is shown.
-
-A few important settings are:
-* 
+The Settings Tab contains various adjustments to what and how data is shown on the map. These options are mostly self-explanatory, and may assist with de-cluttering the map in cases where lots of data is shown. You can turn them on and off to see how they affect the data on the map.
 
 ### Chase Car Tab
+This tab has two functions - one is to allow reporting of your location while out chasing a radiosonde, and the other is to report the recovery of (or failure to recover) a radiosonde.
 
+Entering a callsign and enabling Chase Car mode will result in your location appearing on the map as a car icon for all users. This location will be based on whatever location your device can provide - ideally use something with a decent GPS receiver like a mobile phone! 
 
-### Recovery Tab
+To mark a radiosonde as recovered (... or not recovered), enter the serial number, add some notes, and submit! The 'Report Result' area will indicate if there were any issues submitting the recovery information.
+
+**If you recover a radiosonde, please report this! This helps avoid others going on a fruitless and frustrating search for a radiosonde that may have been already been collected!** 
+
+### Recoveries Tab
+This tab shows the last 3 days of reported radiosonde recoveries
 
 ### Weather Tab
-
-
+This tab provides the ability to enable some weather overlays to the map, such as rain radar data. This can be useful when out chasing!
 
 ## Accessing Launch Site Data
 

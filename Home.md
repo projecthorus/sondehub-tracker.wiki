@@ -4,6 +4,8 @@ This page provides an attempt to document the many features available within the
 We will endeavour to keep this page up-to-date, however some sections may become out-of-date. If you notice issues, please contact Mark at `vk5qi<at>rfhead.net`
 
 ### Acknowledgments
+* SondeHub's operating costs are currently funded through a grant from [Amateur Radio Digital Communications](https://www.ampr.org/), along with regular contributions from our [Patreon](https://patreon.com/sondehub) supporters.
+* All of the data shown on SondeHub is contributed by hundreds of receiver stations all around the world! A huge thanks to these stations for freely contributing their data.
 * The SondeHub Tracker map is based heavily on the [HabHub Tracker](https://tracker.habhub.org), and we thank [Rossen Georgiev](https://github.com/rossengeorgiev/habitat-mobile-tracker) for their excellent work! Our version of the tracker switches to using Leaflet instead of the Google Maps API, and including SondeHub database specific features.
 * The [Tawhiri](https://github.com/cuspaceflight/tawhiri) flight-path prediction system used by SondeHub was developed by [Cambridge University Space-Flight](https://github.com/cuspaceflight). We run our own instance of Tawhiri, utilising wind data gathered from the [Global Forecast System S3 mirror](https://registry.opendata.aws/noaa-gfs-bdp-pds/).
 

@@ -41,6 +41,14 @@ The following table provides some description of the different icons visible on 
 
 Note that multiple colours are used to distinguish different radiosondes, landed payloads, and chase-cars. In many cases, these icons can be clicked on to bring up more information about each object. 
 
+### A Closer Look at a Radiosonde In Flight
+For radiosonde currently in flight, SondeHub automatically runs flight-path predictions showing where the radiosonde is expected to travel. When a radiosonde has been selected, green lines are drawn showing which receiver station contributed the current telemetry packet. 
+
+![Radiosonde in Flight](https://rfhead.net/sondes/docs/prediction.jpg)
+
+A recent feature in SondeHub is the 'Reverse' prediction. This provides an estimate of the launch site of a radiosonde that was first received in mid-air, and allows the SondeHub database to 'allocate' a radiosonde to a known launch site (Used in the Historical data view discussed further below). In the example shown above, the radiosonde was launched from a previously unknown launch site at [Bodega Marine Laboratory](https://marinescience.ucdavis.edu/bml/about)!
+
+## SondeHub Tracker Settings
 
 ### Settings Tab
 The Settings Tab contains various adjustments to what and how data is shown on the map. These options are mostly self-explanatory, and may assist with de-cluttering the map in cases where lots of data is shown. You can turn them on and off to see how they affect the data on the map.

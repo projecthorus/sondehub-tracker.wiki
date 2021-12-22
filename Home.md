@@ -1,10 +1,19 @@
 # SondeHub Tracker
-In-development documentation for the SondeHub Tracker website.
+This page provides an attempt to document the many features available within the SondeHub Tracker.
 
-### History & Acknowledgments
-(Early Habhub -> Habhub mobile tracker -> Sondehub tracker)
+We will endeavour to keep this page up-to-date, however some sections may become out-of-date. If you notice issues, please contact Mark at `vk5qi<at>rfhead.net`
+
+### Acknowledgments
+* The SondeHub Tracker map is based heavily on the [HabHub Tracker](https://tracker.habhub.org), and we thank [Rossen Georgiev](https://github.com/rossengeorgiev/habitat-mobile-tracker) for their excellent work! Our version of the tracker switches to using Leaflet instead of the Google Maps API, and including SondeHub database specific features.
+* The [Tawhiri](https://github.com/cuspaceflight/tawhiri) flight-path prediction system used by SondeHub was developed by [Cambridge University Space-Flight](https://github.com/cuspaceflight). We run our own instance of Tawhiri, utilising wind data gathered from the [Global Forecast System S3 mirror](https://registry.opendata.aws/noaa-gfs-bdp-pds/).
+
+## Purpose
+The SondeHub Tracker provides live and historical view of the data contained within the [SondeHub Radiosonde telemetry database](https://github.com/projecthorus/sondehub-infra/wiki). This data is openly available, and licensed under [Creative Commons By-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+
+
 
 ## SondeHub Map Overview
+The following shows the basic functions of the SondeHub Tracker.
 
 ![SondeHub Map Overview](https://rfhead.net/sondes/docs/sondehub_overview.jpg)
 

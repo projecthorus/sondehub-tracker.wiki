@@ -84,6 +84,8 @@ The landing site for each predictions is numbered incrementally starting from '1
 For many launch sites, the ascent rate, burst altitude and descent rate parameters are calculated based on the many previous radiosonde flights present in the SondeHub database. If a site appears to have incorrect or incomplete data, you can contribute by clicking the link on the launch site popup.
 
 ## Historical Launch Site Data
+_**This feature is still being refined, and there may be some changes to functionality and display styling as improvements are made.**_
+
 From the same Launch Site information popup, clicking 'Historical' will query SondeHub for 'summary' information on previous radiosondes flights that have been assigned to that launch site (based on reverse prediction and proximity data).
 
 ![Historical Data Selection](https://rfhead.net/sondes/docs/historical.jpg)

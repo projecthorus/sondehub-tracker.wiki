@@ -1,4 +1,3 @@
-# SondeHub Tracker
 This page provides an attempt to document the many features available within the SondeHub Tracker.
 
 We will endeavour to keep this page up-to-date, however some sections may become out-of-date. If you notice issues, please contact Mark at `vk5qi<at>rfhead.net`

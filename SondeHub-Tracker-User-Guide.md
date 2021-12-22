@@ -84,3 +84,20 @@ The landing site for each predictions is numbered incrementally starting from '1
 For many launch sites, the ascent rate, burst altitude and descent rate parameters are calculated based on the many previous radiosonde flights present in the SondeHub database. If a site appears to have incorrect or incomplete data, you can contribute by clicking the link on the launch site popup.
 
 ## Historical Launch Data
+From the same Launch Site information popup, clicking 'Historical' will query SondeHub for 'summary' information on previous radiosondes flights that have been assigned to that launch site (based on reverse prediction and proximity data).
+
+![Historical Data Selection](https://rfhead.net/sondes/docs/historical.jpg)
+
+The user can then select the Year and Month of data they wish to plot (including an 'All' option, which can result in a lot of data being plotted), and then click 'Fetch' to plot the information on the map:
+
+![Adelaide 2021-12 Data](https://rfhead.net/sondes/docs/historical_map.jpg)
+
+The last observed position of each radiosonde is plotted on the map as a coloured circle, with the 'cooler' colours representing last positions close to the ground, and 'warmer' colours representing last positions higher in the air (indicating the landing location is fairly uncertain). The circle being filled with dark grey indicates that the radiosonde has recovery information associated with it.
+
+Clicking the marker brings up further details:
+![Historical Sonde Details](https://rfhead.net/sondes/docs/historical_details.jpg)
+
+Plotting the positions of all radiosondes (all years, and all months) from a given launch site can take some time, but gives an indication of the coverage of receivers for that launch site, based on the last observed altitude (and hence the colour):
+![All Adelaide Radiosondes, 2018 through 2021](https://rfhead.net/sondes/docs/all_adelaide_sondes.jpg)
+
+To clear the markers from the map, use the 'Delete Historical' button which will have been added at the top-left of the map.

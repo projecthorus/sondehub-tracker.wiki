@@ -55,13 +55,24 @@ To mark a radiosonde as recovered (... or not recovered), enter the serial numbe
 **If you recover a radiosonde, please report this! This helps avoid others going on a fruitless and frustrating search for a radiosonde that may have been already been collected!** 
 
 ### Recoveries Tab
-This tab shows the last 3 days of reported radiosonde recoveries
+This tab shows the last 3 days of reported radiosonde recoveries. These are also displayed on the map as grey payload icons (refer the Map Legend above).
 
 ### Weather Tab
 This tab provides the ability to enable some weather overlays to the map, such as rain radar data. This can be useful when out chasing!
 
-## Accessing Launch Site Data
+## Launch Site Predictions
+![Launch Site Information](https://rfhead.net/sondes/docs/launch_site.jpg)
 
-### Flight-Path Predictions
+Clicking on a Launch Site icon (display of these may need to be enabled from the Settings Tab) brings up information about the launch site, including:
+* Launch site name
+* Known launch times
 
-### Historical Launch Data
+Clicking the 'Generate Predictions' button will query Tawhiri for flight-path predictions for the next week of launches from the site (limited by the forecast range of the GFS weather model).
+
+![Launch Site Predictions](https://rfhead.net/sondes/docs/flight_path_predictions.jpg)
+
+The landing site for each predictions is numbered incrementally starting from '1', which indicates the next launch from the site. Mousing over the landing icon will show the expected landing time (note that this is in your local timezone), and the parameters used in generating the prediction. Note that the start time used for each prediction is set to 45 minutes before the 'nominal' launch time (e.g. 00Z, 12Z). 
+
+For many launch sites, the ascent rate, burst altitude and descent rate parameters are calculated based on the many previous radiosonde flights present in the SondeHub database. If a site appears to have incorrect or incomplete data, you can contribute by clicking the link on the launch site popup.
+
+## Historical Launch Data

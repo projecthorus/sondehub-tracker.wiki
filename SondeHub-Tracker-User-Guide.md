@@ -101,3 +101,5 @@ Plotting the positions of all radiosondes (all years, and all months) from a giv
 ![All Adelaide Radiosondes, 2018 through 2021](https://rfhead.net/sondes/docs/all_adelaide_sondes.jpg)
 
 To clear the markers from the map, use the 'Delete Historical' button which will have been added at the top-left of the map.
+
+At the current time, radiosonde that have not been assigned to a launch site cannot be queried via this tool. With further database refinements this may be possible in the future.

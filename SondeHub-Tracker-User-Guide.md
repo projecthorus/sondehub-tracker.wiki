@@ -9,6 +9,7 @@ We will endeavour to keep this page up-to-date, however some sections may become
 * All of the data shown on SondeHub is contributed by hundreds of receiver stations all around the world! A huge thanks to these stations for freely contributing their data.
 * The SondeHub Tracker map is based heavily on the [HabHub Tracker](https://tracker.habhub.org) (used for tracking hobbyist high-altitude balloon launches), and we thank [Rossen Georgiev](https://github.com/rossengeorgiev/habitat-mobile-tracker) for their excellent work! Our version of the tracker switches to using Leaflet instead of the Google Maps API, and including SondeHub database specific features.
 * The [Tawhiri](https://github.com/cuspaceflight/tawhiri) flight-path prediction system used by SondeHub was developed by [Cambridge University Space-Flight](https://github.com/cuspaceflight). We run our own instance of Tawhiri, utilising wind data gathered from the [Global Forecast System S3 mirror](https://registry.opendata.aws/noaa-gfs-bdp-pds/).
+* The Skew-T plot library was developed by [dfelix](https://github.com/dfelix/skewt-js) with upgrades by [rittels](https://github.com/rittels/skewt-js).
 
 ### How to access the tracker
 * **Default Mode:** `https://tracker.sondehub.org/` or `https://sondehub.org/`
@@ -67,6 +68,9 @@ This tab shows the last 3 days of reported radiosonde recoveries. These are also
 
 ### Weather Tab
 This tab provides the ability to enable some weather overlays to the map, such as rain radar data. This can be useful when out chasing!
+
+### SkewT Plot Tab
+This tab displays [Skew-T](https://en.wikipedia.org/wiki/Skew-T_log-P_diagram) plots of radiosonde telemetry (if available). To generate a plot, chose a radiosonde from the list at the left of the tracker, then click 'SkewT'. Note that sensor data decoding is not supported for all radiosondes, and so these plots may not be available for all radiosondes types.
 
 ## Launch Site Predictions
 ![Launch Site Information](https://rfhead.net/sondes/docs/launch_site.jpg)

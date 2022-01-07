@@ -38,7 +38,7 @@ The following table provides some description of the different icons visible on 
 | ![Receiver - Patreon](https://rfhead.net/sondes/docs/bronze_receiver.jpg) ![Receiver - Patreon](https://rfhead.net/sondes/docs/silver_receiver.jpg) | Receiver Station ([Patreon](https://patreon.com/sondehub) Supporter!) | | ![Radiosonde Recovered](https://rfhead.net/sondes/docs/payload-recovered.png) | Radiosonde (Landed - Recently Recovered) |
 | ![Launch Site Icon](https://rfhead.net/sondes/docs/launch_site_icon.jpg) | Launch Site | | ![Radiosonde Not Recovered](https://rfhead.net/sondes/docs/payload-not-recovered.png) | Radiosonde (Landed - Unsuccessful Recovery) |
 | ![Balloon Ascending](https://rfhead.net/sondes/docs/balloon_icon.png) | Radiosonde (Ascending) | | ![Chase Car](https://rfhead.net/sondes/docs/car-blue.png) | Chase Car |
-| ![Balloon Descending](https://rfhead.net/sondes/docs/parachute_icon.png) | Radiosonde (Descending) | | 
+| ![Balloon Descending](https://rfhead.net/sondes/docs/parachute_icon.png) | Radiosonde (Descending) | | ![Predicted Burst](https://raw.githubusercontent.com/projecthorus/sondehub-tracker/master/img/markers/balloon-pop.png) | Predicted Burst Location | 
 
 Note that multiple colours are used to distinguish different radiosondes, landed payloads, and chase-cars. In many cases, these icons can be clicked on to bring up more information about each object. 
 

@@ -11,3 +11,6 @@ The Patreon post (publicly accessible) [available here](https://www.patreon.com/
 * At higher (wider) zoom levels you will only see the rough location of radiosondes, as well as newly seen radiosondes. You will also see a message saying to zoom in to get live data.
 * After zooming in, you will start to get live position data for the sondes within the field of view.
 * Radiosonde tracks will no longer by shown by default, but can be enabled by selecting a radiosonde on the map. Multiple radiosondes can be selected.
+
+In addition to the frustum culling changes, we have also:
+* Made the launch site and receiver markers become smaller as you zoom out, reducing clutter on the map (remember you can also disable these markers in settings!).

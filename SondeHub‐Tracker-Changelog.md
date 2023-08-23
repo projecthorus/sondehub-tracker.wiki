@@ -14,3 +14,4 @@ The Patreon post (publicly accessible) [available here](https://www.patreon.com/
 
 In addition to the frustum culling changes, we have also:
 * Made the launch site and receiver markers become smaller as you zoom out, reducing clutter on the map (remember you can also disable these markers in settings!).
+* A popup will appear if there is a newer version of the SondeHub-Tracker website available, prompting you to reload the page.

@@ -4,6 +4,11 @@ The [commit history](https://github.com/projecthorus/sondehub-tracker/commits/ma
 
 If you encounter issues with the tracker, please either [raise an issue](https://github.com/projecthorus/sondehub-tracker/issues) on this repository (preferred), or contact us at support@sondehub.org.
 
+### 2026-02-07 - Horizon Rings Changes
+* Horizon Rings are now only displayed for the currently selected radiosonde (last clicked, either on the map, or on the list).
+* The "Show Horizon Rings" option has been removed from the settings tab.
+We made these changes because the map was getting far too cluttered with horizon rings enabled.
+
 ### 2023-08-23 - Major Behavioural Change - Frustum Culling 
 This is a fairly major change which helps reduce the cost of operating SondeHub, and also helps improve client performance.
 

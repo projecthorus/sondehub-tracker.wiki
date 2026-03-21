@@ -5,7 +5,7 @@ While primarily designed to assist with the tracking, recovery and re-use of met
 We will endeavour to keep this page up-to-date, however some sections may become out-of-date. If you find an error, please contact Mark at `vk5qi<at>rfhead.net`.
 
 ### Acknowledgments
-* SondeHub's operating costs are currently funded through a grant from [Amateur Radio Digital Communications](https://www.ampr.org/), along with regular contributions from our [Patreon](https://patreon.com/sondehub) supporters.
+* SondeHub's operating costs were previously funded through a grant from [Amateur Radio Digital Communications](https://www.ampr.org/), but are now funded with regular contributions from our [Patreon](https://patreon.com/sondehub) supporters, and donations from [Graw](https://www.graw.de/).
 * All of the data shown on SondeHub is contributed by hundreds of receiver stations all around the world! A huge thanks to these stations for freely contributing their data.
 * The SondeHub Tracker map is based heavily on the [HabHub Tracker](https://tracker.habhub.org) (used for tracking hobbyist high-altitude balloon launches), and we thank [Rossen Georgiev](https://github.com/rossengeorgiev/habitat-mobile-tracker) for their excellent work! Our version of the tracker switches to using Leaflet instead of the Google Maps API, and including SondeHub database specific features.
 * The [Tawhiri](https://github.com/cuspaceflight/tawhiri) flight-path prediction system used by SondeHub was developed by [Cambridge University Space-Flight](https://github.com/cuspaceflight). We run our own instance of Tawhiri, utilising wind data gathered from the [Global Forecast System S3 mirror](https://registry.opendata.aws/noaa-gfs-bdp-pds/).
@@ -14,7 +14,6 @@ We will endeavour to keep this page up-to-date, however some sections may become
 ### How to access the tracker
 * **Default Mode:** `https://tracker.sondehub.org/` or `https://sondehub.org/`
 * **Single-Sonde View:** `https://sondehub.org/<serial_number_here>`  (Useful when linking to a particular radiosonde path!)
-* **Historical View:** `https://sondehub.org/historical` (Not yet available)
 
 ## SondeHub Tracker Overview
 The following diagram shows the basic functions of the SondeHub Tracker in its default operating mode, when accessed via `https://sondehub.org`. 
@@ -65,9 +64,13 @@ This tab has an interface to allow reporting of a radiosonde recovery.
 
 To mark a radiosonde as recovered (... or not recovered), enter the serial number, add some notes, and submit! The 'Report Result' area will indicate if there were any issues submitting the recovery information.
 
-There is also an option to mark a radiosonde as 'planned to be recovered' - however this function is not intended for 'reserving' recoveries for a later date - radiosondes are always 'first-come-first-served'.
-
 **If you recover a radiosonde, please report this! This helps avoid others going on a fruitless and frustrating search for a radiosonde that may have been already been collected!** 
+
+There is also an option to mark a radiosonde as 'planned to be recovered'. This is NOT intended for reserving radiosondes for recovery in a few days - radiosondes are always 'first-come-first-served'. If you really want a particular radiosonde, be there when it lands, and use the [chase-car mode](https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide#chase-car-tab) to let others know that you are out hunting! 
+
+The planned recovery option is intended for scenarios like the following:
+* You have located the radiosonde, but cannot physically access it and will be back with appropriate equipment (e.g. a big stick)
+* The radiosonde has landed in private property and you have contacted the landowner and have organised recovery.
 
 This tab also shows the last 3 days of reported radiosonde recoveries. These are also displayed on the map as grey payload icons (refer the Map Legend above).
 

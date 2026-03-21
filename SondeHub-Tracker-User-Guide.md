@@ -56,16 +56,20 @@ A recent feature in SondeHub is the 'Reverse' prediction. This provides an estim
 The Settings Tab contains various adjustments to what and how data is shown on the map. These options are mostly self-explanatory, and may assist with de-cluttering the map in cases where lots of data is shown. You can turn them on and off to see how they affect the data on the map.
 
 ### Chase Car Tab
-This tab has two functions - one is to allow reporting of your location while out chasing a radiosonde, and the other is to report the recovery of (or failure to recover) a radiosonde.
+This tab has options to allow you to report your location when our chasing a radiosonde. **We strongly recommending enabling so that other hunters in your area know you are intending on recovering a sonde!**
 
 Entering a callsign and enabling Chase Car mode will result in your location appearing on the map as a car icon for all users. This location will be based on whatever location your device can provide - ideally use something with a decent GPS receiver like a mobile phone! 
 
+### Recoveries Tab
+This tab has an interface to allow reporting of a radiosonde recovery.
+
 To mark a radiosonde as recovered (... or not recovered), enter the serial number, add some notes, and submit! The 'Report Result' area will indicate if there were any issues submitting the recovery information.
+
+There is also an option to mark a radiosonde as 'planned to be recovered' - however this function is not intended for 'reserving' recoveries for a later date - radiosondes are always 'first-come-first-served'.
 
 **If you recover a radiosonde, please report this! This helps avoid others going on a fruitless and frustrating search for a radiosonde that may have been already been collected!** 
 
-### Recoveries Tab
-This tab shows the last 3 days of reported radiosonde recoveries. These are also displayed on the map as grey payload icons (refer the Map Legend above).
+This tab also shows the last 3 days of reported radiosonde recoveries. These are also displayed on the map as grey payload icons (refer the Map Legend above).
 
 ### Weather Tab
 This tab provides the ability to enable some weather overlays to the map, such as rain radar data. This can be useful when out chasing!

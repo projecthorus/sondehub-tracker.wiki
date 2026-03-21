@@ -66,7 +66,7 @@ To mark a radiosonde as recovered (... or not recovered), enter the serial numbe
 
 **If you recover a radiosonde, please report this! This helps avoid others going on a fruitless and frustrating search for a radiosonde that may have been already been collected!** 
 
-There is also an option to mark a radiosonde as 'planned to be recovered'. This is NOT intended for reserving radiosondes for recovery in a few days - radiosondes are always 'first-come-first-served'. If you really want a particular radiosonde, be there when it lands, and use the [chase-car mode](https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide#chase-car-tab) to let others know that you are out hunting! 
+There is also an option to mark a radiosonde as 'planned to be recovered'. **This is NOT intended for reserving radiosondes for recovery in a few days - radiosondes are always 'first-come-first-served'. If you really want a particular radiosonde, be there when it lands, and use the [chase-car mode](https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide#chase-car-tab) to let others know that you are out hunting!**
 
 The planned recovery option is intended for scenarios like the following:
 * You have located the radiosonde, but cannot physically access it and will be back with appropriate equipment (e.g. a big stick)

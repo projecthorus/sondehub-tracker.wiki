@@ -1,4 +1,9 @@
-(TODO - page describing how to clear browser cache for some common browsers, to get to the latest version of SondeHub).
+This page provides some assistance on clearing your browser cache so that the SondeHub Tracker can update properly.
+
+### Chrome (Windows / OSX)
+First, try requesting a 'Hard Refresh' by holding down shift while clicking the refresh button. 
+
+If this doesn't work, click on the page settings icon (to the left of the URL), and go to 'Site Settings'. In the page that opens there should be a 'Delete Data' button. 
 
 
 ### Android (Chrome)

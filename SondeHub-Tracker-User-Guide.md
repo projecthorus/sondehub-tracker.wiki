@@ -49,6 +49,7 @@ For radiosonde currently in flight, SondeHub automatically runs flight-path pred
 
 A recent feature in SondeHub is the 'Reverse' prediction. This provides an estimate of the launch site of a radiosonde that was first received in mid-air, and allows the SondeHub database to 'allocate' a radiosonde to a known launch site (Used in the Historical data view discussed further below). In the example shown above, the radiosonde was launched from a previously unknown launch site at [Bodega Marine Laboratory](https://marinescience.ucdavis.edu/bml/about)!
 
+### Horizon Rings
 <img width="400" height="352" alt="Screen Shot 2026-03-25 at 23 16 41" src="https://github.com/user-attachments/assets/441e695f-be32-48ba-be43-671ac4d1a249" />
 
 Also shown around the currently selected radiosonde (either by clicking on a balloon/parachute icon, or selecting a sonde from the list on the left), are two circles. The blue circle represents the radio horizon of the selected radiosonde, where the sonde is just at 0 degrees elevation from a location on the circle at 0m ASL. The green circle is the '5 degree elevation horizon', and is used as an indication where the sonde is very likely to be received within. If you're within the green circle and can't receive signals from the radiosonde, then you may have a receiver issue!

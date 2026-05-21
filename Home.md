@@ -5,7 +5,7 @@ The data shown on SondeHub is provided by over 1000 volunteer stations running s
 
 There is a guide (mostly accurate!) on using the tracker available here: https://github.com/projecthorus/sondehub-tracker/wiki/SondeHub-Tracker-User-Guide
 
-If this is your first time hunting radiosonde, please read the [Radiosonde Hunting Etiquette](https://github.com/projecthorus/sondehub-tracker/wiki/Radiosonde-Hunting-Etiquette) page!  
+**If this is your first time hunting radiosondes, please read the [Radiosonde Hunting Etiquette](https://github.com/projecthorus/sondehub-tracker/wiki/Radiosonde-Hunting-Etiquette) page! ** 
 
 ### Support Us!
 SondeHub is quite expensive to run - please consider supporting us via our Patreon: https://www.patreon.com/sondehub

@@ -15,11 +15,21 @@ Remember this is meant to be a fun hobby, not a competition!
 ## Recovery Reporting
 Timely reporting of recoveries (or failed recoveries) is essential - this ensures that other hunters know not to waste their time driving a potentially long distance for nothing. **If you can, report the recovery on-site, as soon as you have it in hand.**
 
-The easiest way to report a recovered radiosonde is using https://sondehub.org/found - this page will walk you through supplying the correct information, and accurately reporting the landing location.
+The easiest way to report a recovered radiosonde is using https://sondehub.org/found - this page will walk you through supplying the correct information, and accurately reporting the landing location. If you make a mistake, or need to update the recovery status, you can submit the recovery report again. The newest report will be shown on the map.
 
 You can also report recoveries using the legacy interface on the SondeHub Tracker itself. Please include a descriptive report of how you found the radiosonde!
 
 Recovery reports now appear immediately on the SondeHub Tracker - so keep an eye on the tracker for the grey 'recovered payload' icons. 
+
+### 'Planned' Recoveries
+There is also an option to mark a radiosonde as 'planned to be recovered'. **This is NOT intended for reserving radiosondes for long periods of time - radiosondes are always 'first-come-first-served'. If you really want a particular radiosonde, be there as soon as possible after landing, and enable [chase mode](https://github.com/projecthorus/sondehub-tracker/wiki/Radiosonde-Hunting-Etiquette#chase-mode) to let others know that you are out hunting!**
+
+The planned recovery option is intended for limited scenarios like the following:
+* You have located the radiosonde, but cannot physically access it and will be back with appropriate equipment (e.g. a big stick)
+* The radiosonde has landed in private property and you have contacted the landowner and have organised recovery.
+* You are on the way to the sonde *right now* and can't use the chase car mode for some reason.
+
+If your plans change, submit another report with 'Not recovered' to let others know the sonde is fair game.
 
 ## 'Chase Mode'
 The SondeHub Tracker website has the ability to report your location on the tracker. Enabling chase mode can be considered 'announcing' your intentions to recover a radiosonde that might be in the air. Other hunters can see you're out and about, and make decisions accordingly. 

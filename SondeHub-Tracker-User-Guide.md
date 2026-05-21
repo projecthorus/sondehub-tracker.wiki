@@ -67,7 +67,7 @@ This tab has options to allow you to report your location when our chasing a rad
 Entering a callsign and enabling Chase Car mode will result in your location appearing on the map as a car icon for all users. This location will be based on whatever location your device can provide - ideally use something with a decent GPS receiver like a mobile phone! 
 
 ### Recoveries Tab
-This tab has an interface to allow reporting of a radiosonde recovery.
+This tab has an interface to allow reporting of a radiosonde recovery. You can also report recoveries at https://sondehub.org/found
 
 To mark a radiosonde as recovered (... or not recovered), enter the serial number, add some notes, and submit! The 'Report Result' area will indicate if there were any issues submitting the recovery information.
 

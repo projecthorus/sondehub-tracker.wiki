@@ -1,6 +1,6 @@
-This page gives some recommendations on best practices when heading out to hunt a radiosonde. 
+This page gives some recommendations on best practices when heading out to hunt a radiosonde. Please consider the points on this page, so we can all enjoy this weird and fun hobby!
 
-Please consider the points on this page, so we can all enjoy this weird and fun hobby!
+_Note: This page is new, and regularly being updated. If you have suggestions, please email us at support@sondehub.org or join our [Discord](https://sondehub.org/go/discord)._
 
 ## Short Version
 If you are just after the most important points:

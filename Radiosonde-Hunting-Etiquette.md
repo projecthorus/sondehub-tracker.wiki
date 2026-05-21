@@ -40,7 +40,7 @@ This feature will use whatever geolocation your web browser can provide - for th
 * [rdz_ttgo_sonde](https://github.com/dl9rdz/rdz_ttgo_sonde) has a chase car option that can be [enabled](https://github.com/dl9rdz/rdz_ttgo_sonde/wiki/SondeHub-settings#sondehub-location-reporting-sondehubchase).
 * [ChaseMapper](https://github.com/projecthorus/chasemapper) can upload chase car positions, and show other chase cars on its map.
 
-_It would be excellent if developers of radiosonde hunting applications (e.g. MySondyGo) included chase car position functionality!_
+_If you use other radiosonde hunting apps, please consider submitting feature requests to the developers to add chase car reporting functionality!_
 
 ## Finding your local Radiosonde Hunting Community
 As this hobby increases in popularity, it helps to find your local radiosonde hunting community, to help coordination.

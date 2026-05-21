@@ -2,7 +2,7 @@ This page gives some recommendations on best practices when heading out to hunt 
 
 _Note: This page is new, and regularly being updated. If you have suggestions, please email us at support@sondehub.org or join our [Discord](https://sondehub.org/go/discord)._
 
-## Short Version
+# Short Version
 If you are just after the most important points:
 * **When heading out hunting, enable 'Chase Mode' on the SondeHub Tracker** (or [Chasemapper](https://github.com/projecthorus/chasemapper)) - this lets other hunters know you are on the move.
 * Keep an eye on the tracker for other hunters that might also be on the way. 
@@ -11,8 +11,8 @@ If you are just after the most important points:
 
 Remember this is meant to be a fun hobby, not a competition!
 
-## Longer Version
-### Recovery Reporting
+# Longer Version
+## Recovery Reporting
 Timely reporting of recoveries (or failed recoveries) is essential - this ensures that other hunters know not to waste their time driving a potentially long distance for nothing. **If you can, report the recovery on-site, as soon as you have it in hand.**
 
 The easiest way to report a recovered radiosonde is using https://sondehub.org/found - this page will walk you through supplying the correct information, and accurately reporting the landing location.
@@ -21,7 +21,7 @@ You can also report recoveries using the legacy interface on the SondeHub Tracke
 
 Recovery reports now appear immediately on the SondeHub Tracker - so keep an eye on the tracker for the grey 'recovered payload' icons. 
 
-### 'Chase Mode' - SondeHub Tracker
+## 'Chase Mode'
 The SondeHub Tracker website has the ability to report your location on the tracker. Enabling chase mode can be considered 'announcing' your intentions to recover a radiosonde that might be in the air. Other hunters can see you're out and about, and make decisions accordingly. 
 
 <img width="870" height="488" alt="Screen Shot 2026-05-21 at 11 05 05" src="https://github.com/user-attachments/assets/e20ca9dd-1e51-4324-bdaa-49fc8504aab8" />
@@ -29,13 +29,20 @@ The SondeHub Tracker website has the ability to report your location on the trac
 **Figure: A chase car on the way to recover a radiosonde.**
 
 You can enable this by clicking on the car icon at the top-right of the page, entering a callsign (or a nickname), and clicking 'Enable'.
+
 <img width="535" height="499" alt="Screen Shot 2026-05-21 at 11 32 13" src="https://github.com/user-attachments/assets/9b5e5c05-6555-469a-8a2a-7f386c6cfcc7" />
 
 **Figure: The Chase Mode settings tab.**
 
-This feature will use whatever geolocation your web browser can provide - for the most accurate position reporting it's best to run this in a mobile phone.
+This feature will use whatever geolocation your web browser can provide - for the most accurate position reporting its best to run this on a mobile phone.
 
-### Finding your local Radiosonde Hunting Community
+### Other methods to report your Chase Car Position
+* [rdz_ttgo_sonde](https://github.com/dl9rdz/rdz_ttgo_sonde) has a chase car option that can be [enabled](https://github.com/dl9rdz/rdz_ttgo_sonde/wiki/SondeHub-settings#sondehub-location-reporting-sondehubchase).
+* [ChaseMapper](https://github.com/projecthorus/chasemapper) can upload chase car positions, and show other chase cars on its map.
+
+_It would be excellent if developers of radiosonde hunting applications (e.g. MySondyGo) included chase car position functionality!_
+
+## Finding your local Radiosonde Hunting Community
 As this hobby increases in popularity, it helps to find your local radiosonde hunting community, to help coordination.
 
 * Worldwide: [Sondehub Discord server](https://sondehub.org/go/discord)
